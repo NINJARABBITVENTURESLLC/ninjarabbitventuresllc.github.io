@@ -35,7 +35,7 @@ p{margin:0 0 1em}
 .site-header{position:sticky;top:0;z-index:50;background:rgba(11,19,32,.72);-webkit-backdrop-filter:saturate(1.5) blur(18px);backdrop-filter:saturate(1.5) blur(18px);border-bottom:1px solid rgba(255,255,255,.09)}
 .header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:64px}
 .brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font-size:16.5px;letter-spacing:-.01em;white-space:nowrap}
-.brand-mark{width:34px;height:34px;display:block;border-radius:9px}
+.brand-mark{width:auto;height:40px;display:block;object-fit:contain}
 .brand-name{font-weight:700}
 .brand-sub{font-weight:500;color:#B4C2D6}
 .site-nav{display:flex;align-items:center;gap:6px}
@@ -159,7 +159,7 @@ p{margin:0 0 1em}
 .about-grid .copy p{font-size:18px;color:var(--muted);max-width:34em}
 .studio-card{position:relative;overflow:hidden;border-radius:var(--r);padding:36px;background:linear-gradient(160deg,#10203A,#0B1320);color:#fff;border:1px solid #1D3050}
 .studio-card::before{content:"";position:absolute;right:-70px;top:-70px;width:280px;height:280px;border-radius:50%;background:radial-gradient(closest-side,rgba(20,168,139,.35),transparent)}
-.studio-card .big-mark{position:absolute;right:-36px;bottom:-36px;width:200px;opacity:.10;border-radius:44px}
+.studio-card .big-mark{position:absolute;right:-28px;bottom:-28px;width:auto;height:210px;opacity:.12}
 .studio-card dl{position:relative;margin:0;display:grid;gap:0}
 .studio-card .row{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.1)}
 .studio-card .row:last-child{border-bottom:0}
@@ -240,6 +240,7 @@ p{margin:0 0 1em}
   .section-head{margin-bottom:36px}
   .header-inner{flex-wrap:wrap;gap:0;padding-top:8px;padding-bottom:6px;min-height:0}
   .brand{font-size:15.5px;min-height:40px}
+  .brand-mark{height:34px}
   .site-nav{width:100%;justify-content:space-between;margin:0 -8px;padding-bottom:2px}
   .site-nav a{font-size:13.5px;padding:7px 9px}
   .pillars,.trust{grid-template-columns:1fr}
