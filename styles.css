@@ -242,3 +242,38 @@ p{margin:0 0 1em}
   .doc-layout{display:block;padding:0}
   a{color:#000}
 }
+
+/* Walkthrough */
+.walk{background:var(--bg)}
+.walk .section-head{margin-bottom:48px}
+.walk-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:center}
+.walk-media{display:flex;flex-direction:column;align-items:center;gap:18px}
+.video-phone{width:100%;max-width:320px}
+.video-phone video{display:block;width:100%;height:auto;aspect-ratio:886/1920;background:#F4F7FB;border-radius:12.5% / 5.8%;object-fit:cover}
+.video-phone::after{display:none}
+.walk-caption{margin:0;font-size:14px;color:var(--muted);font-weight:500}
+.steps{list-style:none;counter-reset:step;margin:0;padding:0;display:grid;gap:14px}
+.steps li{counter-increment:step;position:relative;padding:22px 24px 22px 78px;border-radius:22px;background:var(--surface);border:1px solid var(--line)}
+.steps li::before{content:counter(step);position:absolute;left:22px;top:22px;width:40px;height:40px;border-radius:12px;background:var(--chip-bg);color:var(--chip-fg);display:grid;place-items:center;font-weight:700;font-size:17px;font-variant-numeric:tabular-nums}
+.steps h3{font-size:19px;letter-spacing:-.015em;margin-bottom:6px}
+.steps p{margin:0;color:var(--muted);font-size:16px}
+.prose .callout.walk-link{background:var(--chip-bg);border-color:transparent}
+.prose .callout.walk-link a{font-weight:650}
+@media (max-width:1000px){
+  .walk-grid{grid-template-columns:1fr;gap:48px}
+  .video-phone{max-width:300px}
+  .walk-copy{max-width:640px;margin-inline:auto;width:100%}
+}
+@media (max-width:640px){
+  .walk .section-head{margin-bottom:36px}
+  .video-phone{max-width:260px}
+  .steps li{padding:20px 20px 20px 68px}
+  .steps li::before{left:18px;top:20px;width:36px;height:36px}
+}
+
+.hero .cta-row{margin-bottom:18px}
+.hero-walk{margin:0 0 26px}
+.hero-walk a{display:inline-flex;align-items:center;gap:10px;color:#D5DFEE;text-decoration:none;font-size:15px;font-weight:600}
+.hero-walk a:hover{color:#fff;text-decoration:underline}
+.hero-walk .play{width:26px;height:26px;border-radius:50%;border:1px solid rgba(255,255,255,.32);background:rgba(255,255,255,.06);position:relative;flex:none}
+.hero-walk .play::after{content:"";position:absolute;left:10px;top:7px;border-style:solid;border-width:6px 0 6px 9px;border-color:transparent transparent transparent #5FE0C3}
