@@ -304,3 +304,38 @@ p{margin:0 0 1em}
 .hero-walk a:hover{color:#fff;text-decoration:underline}
 .hero-walk .play{width:26px;height:26px;border-radius:50%;border:1px solid rgba(255,255,255,.32);background:rgba(255,255,255,.06);position:relative;flex:none}
 .hero-walk .play::after{content:"";position:absolute;left:10px;top:7px;border-style:solid;border-width:6px 0 6px 9px;border-color:transparent transparent transparent #5FE0C3}
+
+/* Apps & Projects (Dec 16, 2026) */
+.app-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
+.app-card{display:flex;flex-direction:column;padding:32px 30px 30px;border-radius:var(--r);background:var(--surface-2);border:1px solid var(--line);box-shadow:0 1px 2px rgba(11,19,32,.04),0 18px 40px -28px rgba(11,19,32,.35);scroll-margin-top:96px;transition:transform .18s,box-shadow .18s}
+.app-card:hover{transform:translateY(-3px);box-shadow:0 1px 2px rgba(11,19,32,.05),0 26px 48px -26px rgba(11,19,32,.4)}
+@media (prefers-reduced-motion:reduce){.app-card{transition:none}.app-card:hover{transform:none}}
+.app-card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:24px}
+.app-card-icon{flex:none;width:80px;height:80px;border-radius:18px;display:block;box-shadow:0 0 0 1px rgba(0,0,0,.08),0 14px 28px -12px rgba(11,19,32,.45)}
+.app-card-icon-generic{display:grid;place-items:center;color:#fff;background:linear-gradient(150deg,#1E6BB8 0%,#0E8A73 100%)}
+.app-card-icon-generic svg{width:42px;height:42px}
+.pill-status{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.pill-status .dot{width:7px;height:7px;border-radius:50%}
+.pill-soon-app{color:var(--chip-fg);background:var(--chip-bg);border:1px solid #B9E2D6}
+.pill-soon-app .dot{background:var(--teal)}
+.pill-dev{color:#1E5A9C;background:#EAF1FA;border:1px solid #C6D9F0}
+.pill-dev .dot{background:var(--steel)}
+@media (prefers-color-scheme:dark){
+  .pill-soon-app{border-color:#1F4A47}
+  .pill-dev{color:#9CC4F2;background:#132A47;border-color:#24436B}
+  .app-card{box-shadow:none}
+}
+.app-kind{margin:0 0 8px;font-size:12.5px;font-weight:650;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.app-card h3{font-size:26px;letter-spacing:-.025em;line-height:1.15;margin-bottom:12px}
+.app-card h3 .name-soon{display:block;margin-top:4px;font-size:16px;font-weight:500;letter-spacing:0;color:var(--muted)}
+.app-desc{margin:0 0 20px;color:var(--muted);font-size:16px}
+.app-feats{list-style:none;margin:0 0 22px;padding:18px 0 0;border-top:1px solid var(--line);display:grid;gap:12px}
+.app-feats li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:var(--text);line-height:1.45}
+.af-ic{flex:none;width:28px;height:28px;border-radius:8px;background:var(--chip-bg);color:var(--chip-fg);display:grid;place-items:center;margin-top:-1px}
+.af-ic svg{width:16px;height:16px}
+.app-status-note{margin:auto 0 0;font-size:14.5px;color:var(--muted)}
+.app-link{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-weight:650;font-size:15.5px;text-decoration:none}
+.app-link:hover{text-decoration:underline}
+#apps,#prioritize-my-life,#sales-tracker{scroll-margin-top:96px}
+@media (max-width:1000px){.app-cards{grid-template-columns:1fr;max-width:640px}}
+@media (max-width:640px){.app-card{padding:26px 22px 24px}.app-card-icon{width:68px;height:68px;border-radius:15px}.app-card-icon-generic svg{width:36px;height:36px}}
